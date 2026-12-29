@@ -29,6 +29,28 @@ Among the ten area names with the most listings, Oakville and Midtown Toronto ha
 
 Price had a weak linear correlation with latitude (−0.069) and almost no linear correlation with longitude (−0.002). This does not rule out more complex geographic relationships.
 
+### Original exploratory charts
+
+The listing-price distribution is strongly right-skewed, with a small number of very high-priced properties.
+
+![Original price distribution](ontario_price_distribution.png)
+
+The top 20 most represented area names in the dataset are shown below.
+
+![Original top 20 areas by listing count](ontario_top20_listing_counts.png)
+
+The original ranking across all 1,101 area names identified **Bridle Path** as having the highest mean asking price ($15.18 million across seven listings). Appleby averaged $9 million, but had only one listing. **Manitowaning** had the lowest average ($14,999, one listing). These extreme values are not reliable estimates of typical neighborhood prices, and property types are unknown.
+
+![Original top 20 areas by highest average property price](ontario_top20_expensive_areas.png)
+
+![Original bottom 20 areas by lowest average property price](ontario_bottom20_lowest_prices.png)
+
+### Geographic distribution
+
+The original latitude–longitude chart used the locations and asking prices of all 23,126 cleaned listings. The following static recreation uses the same observations, with a logarithmic colour scale to make the wide price range easier to see. Listings are concentrated in southern Ontario; this describes dataset coverage, not population or housing supply.
+
+![Geographic distribution of Ontario listing prices](ontario_geographic_prices.png)
+
 ## Modeling Approach
 
 - Target: property listing price.
@@ -64,6 +86,6 @@ Python · pandas · NumPy · Matplotlib · Seaborn · Plotly · scikit-learn
 - [Original analysis notebook](notebooks/Ontario_House_Price_Prediction_Analysis%20.ipynb)
 - [Property dataset](data/Ontario_properties.csv)
 
-To rerun the notebook from its folder, change the CSV-loading path to `../data/Ontario_properties.csv`. The saved interactive Plotly output was removed to reduce notebook size; its plotting code remains available.
+To rerun the notebook from its folder, change the CSV-loading path to `../data/Ontario_properties.csv`. The large saved interactive Plotly output was removed to reduce notebook size; its plotting code and the four original static chart outputs remain available.
 
-*December 2026 portfolio update: AI assistance was used to verify the cleaning counts, prepare the two summary charts, and review the project documentation. The original analysis code and saved numerical results were preserved.*
+*December 2026 portfolio update: AI assistance was used to verify the cleaning counts, prepare the summary charts and restore the original exploratory visualizations, and review the project documentation. The original analysis code and saved numerical results were preserved.*
